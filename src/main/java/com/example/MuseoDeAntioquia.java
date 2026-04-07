@@ -1,0 +1,20 @@
+package com.example;
+
+public class MuseoDeAntioquia implements EspacioCultural {
+
+    public String getNombre() {
+        return "Museo de Antioquia";
+    }
+
+    public void mostrarHorario() {
+        System.out.println("Horario: 10:00 AM - 5:30 PM");
+    }
+
+    public String obtenerRequisitoEntrada() {
+        return "Boleta pagada";
+    }
+
+    public void realizarActividadPrincipal() {
+        System.out.println("Actividad: Viendo obras de Fernando Botero...");
+    }
+}
